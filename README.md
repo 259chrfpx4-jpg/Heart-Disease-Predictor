@@ -41,4 +41,4 @@ Python 3, pandas, NumPy, scikit-learn, matplotlib, seaborn, ipywidgets.
 
 ## Note
 
-This tool is a decision aid for qualified medical professionals and is not a substitute for clinical judgment. The dataset is publicly available and contains no personally identifiable information.
+This tool is a school project, not for real world medical use.
